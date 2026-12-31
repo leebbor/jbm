@@ -114,8 +114,8 @@ document.addEventListener("DOMContentLoaded", function () {
   // =========================
 
    const SCRIPT_URL =
-    "https://script.google.com/macros/s/AKfycbzibVzI8qpTEhjHw-pj26XXLTIXHWurRld2ouE2r_7cbf9QExVtHDsc2sNT5vGbAh8ZQQ/exec";
-  
+    "https://script.google.com/macros/s/AKfycbwU2KN_lvqC5cGHnHDlx09KnAUHm4GMfkjxJ2ztruonZiqtf2XufRpj8W6W1C-JUcPS/exec";
+
   // =========================
   // 집주인 목록 불러오기
   // =========================
